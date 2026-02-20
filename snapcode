@@ -1,0 +1,31 @@
+# Snapchat Static Page
+
+import javax.swing.*;
+import java.awt.*;
+
+public class SnapchatStaticPage {
+    public static void main(String[] args) {
+        JFrame frame = new JFrame("Snapchat Static Page");
+        frame.setDefaultCloseOperation(JFrame.EXIT_ON_CLOSE);
+        frame.setSize(400, 600);
+        
+        JPanel panel = new JPanel();
+        panel.setLayout(new BorderLayout());
+        
+        JLabel titleLabel = new JLabel("Snapchat", SwingConstants.CENTER);
+        titleLabel.setFont(new Font("Arial", Font.BOLD, 24));
+        panel.add(titleLabel, BorderLayout.NORTH);
+        
+        JTextArea descriptionArea = new JTextArea("Welcome to Snapchat! Share your moments with friends.");
+        descriptionArea.setLineWrap(true);
+        descriptionArea.setWrapStyleWord(true);
+        descriptionArea.setEditable(false);
+        panel.add(descriptionArea, BorderLayout.CENTER);
+        
+        JButton loginButton = new JButton("Log In");
+        panel.add(loginButton, BorderLayout.SOUTH);
+        
+        frame.add(panel);
+        frame.setVisible(true);
+    }
+}
